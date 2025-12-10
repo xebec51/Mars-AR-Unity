@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="mars_target" size="1.000000 1.425926" />
+    <ImageTarget name="mugiwara" size="3.000000 2.000000" />
+  </Tracking>
+</QCARConfig>
